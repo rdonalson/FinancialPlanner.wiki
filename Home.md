@@ -12,5 +12,5 @@ Then do the same with your debits (Bills, mortgage, car payment, etc).  Enter de
 </p><p>
 Then enter your starting Balance. 
 </p><p>
-3. Then go to the Display Section.  With either the Timeline or the Ledger Display & Export enter a time frame and click enter.
+3. Then go to the Display Section.  With either the Timeline or the Ledger Display & Export enter a time frame and click enter.  With Ledger Display & Export you can export your data to Excel.
 </p>
