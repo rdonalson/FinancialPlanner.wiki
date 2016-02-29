@@ -1,7 +1,7 @@
 Welcome to the Simple Financial Planner wiki!
 </p><p>
-Demo: http://rickdonalson-financialplanner.azurewebsites.net/
-Login:  Tom.Jones@me.com
+Demo: http://rickdonalson-financialplanner.azurewebsites.net/<br/>
+Login:  Tom.Jones@me.com<br/>
 Pswrd:  Abc123*
 </p><p>
 **Operation is simple:**
