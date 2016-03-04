@@ -6,7 +6,7 @@ Pswrd:  Abc123*
 </p><p>
 **Operation is simple:**
 </p><p>
-1. Register using your email or make one up!  Emails have to be in this format "blah.blah@mydomain.com" or "bblah@mydomain.net" with any top level domain, etc.  You can also use Facebook or Twitter.
+1. Register using your email, Facebook or Twitter.
 </p><p>
 2. Once logged in go to the Item Detail section and add your credits (Income sources: paychecks, tax refunds, etc.) and the Period of Occurrence.  Be sure to enter the amounts you get after taxes are taken out (take-home pay).
 </p><p>
