@@ -28,6 +28,7 @@ The local db in App_Data doesn't require a login or password, but for a Network 
 </p><p>
 If you want to setup the alternative methods of registering and authentication with Twitter and Facebook then setup accounts with them and add the Logins, Passwords, AppIDs, AppSecrets, etc. to the Resources Parameters in the "*.Web" project.
 </p><p>
+<hr/>
 </p><p>
 **Points of interest for Employers:**
 </p><p>
