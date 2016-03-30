@@ -28,3 +28,35 @@ The local db in App_Data doesn't require a login or password, but for a Network 
 </p><p>
 If you want to setup the alternative methods of registering and authentication with Twitter and Facebook then setup accounts with them and add the Logins, Passwords, AppIDs, AppSecrets, etc. to the Resources Parameters in the "*.Web" project.
 </p><p>
+
+FinancialPlanner.Infrastructure - 
+Domains & Repositories:
+https://github.com/rdonalson/FinancialPlanner/tree/master/FinancialPlanner.Infrastructure/Domain/ItemDetail 
+
+FinancialPlanner.Web – 
+Common JS:
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/common/common.js 
+
+Custom Flot jQuery Plugin:
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/flot/jquery.flot.fp-time.js 
+
+Display Section -
+Timeline Chart:
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/TimelineController.cs 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/codebehind/views/Timeline/Index.js 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/Index.cshtml
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/_TimelineChart.cshtml 
+
+Ledger Readout:
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/LedgerController.cs 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/Index.cshtml 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/_LedgerReadout.cshtml 
+
+Ledger & Timeline Procedure:
+https://github.com/rdonalson/FinancialPlanner/blob/master/Database%20Scripts/Ledger/Script%20spCreateLedgerReadout.sql 
+
+ItemDetail Section -  
+Typical for Credits and Debit editing (Two years older and a little less sophisticated)
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Controllers/CreditsController.cs 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Views/Credits/Edit.cshtml 
+https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Views/Shared/_EditForm.cshtml 
