@@ -30,13 +30,15 @@ If you want to setup the alternative methods of registering and authentication w
 </p><p>
 <hr/>
 </p><p>
-**Points of interest for Employers:**
+### **Points of interest for Employers:**
 </p><p>
 _**FinancialPlanner.Infrastructure -**_ 
+</p><p>
 Domains & Repositories:
 https://github.com/rdonalson/FinancialPlanner/tree/master/FinancialPlanner.Infrastructure/Domain/ItemDetail 
 </p><p>
 _**FinancialPlanner.Web – **_
+</p><p>
 Common JS:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/common/common.js 
 </p><p>
@@ -44,6 +46,7 @@ Custom Flot jQuery Plugin:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/flot/jquery.flot.fp-time.js 
 </p><p>
 _**Display Section -**_
+</p><p>
 Timeline Chart:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/TimelineController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/codebehind/views/Timeline/Index.js 
@@ -58,7 +61,8 @@ https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/A
 Ledger & Timeline Procedure:
 https://github.com/rdonalson/FinancialPlanner/blob/master/Database%20Scripts/Ledger/Script%20spCreateLedgerReadout.sql 
 </p><p>
-_**ItemDetail Section -**_  
+_**ItemDetail Section -**_ 
+</p><p> 
 Typical for Credits and Debit editing (Two years older and a little less sophisticated)
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Controllers/CreditsController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Views/Credits/Edit.cshtml 
