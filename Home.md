@@ -34,36 +34,36 @@ If you want to setup the alternative methods of registering and authentication w
 </p><p>
 _**FinancialPlanner.Infrastructure -**_ 
 </p><p>
-Domains & Repositories:
+_Domains & Repositories:_
 https://github.com/rdonalson/FinancialPlanner/tree/master/FinancialPlanner.Infrastructure/Domain/ItemDetail 
 </p><p>
-_**FinancialPlanner.Web – **_
+_**FinancialPlanner.Web –**_
 </p><p>
-Common JS:
+_Common JS:_
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/common/common.js 
 </p><p>
-Custom Flot jQuery Plugin:
+_Custom Flot jQuery Plugin:_
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/flot/jquery.flot.fp-time.js 
 </p><p>
 _**Display Section -**_
 </p><p>
-Timeline Chart:
+_Timeline Chart:_
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/TimelineController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/codebehind/views/Timeline/Index.js 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/Index.cshtml
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/_TimelineChart.cshtml 
 </p><p>
-Ledger Readout:
+_Ledger Readout:_
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/LedgerController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/Index.cshtml 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/_LedgerReadout.cshtml 
 </p><p>
-Ledger & Timeline Procedure:
+_Ledger & Timeline Procedure:_
 https://github.com/rdonalson/FinancialPlanner/blob/master/Database%20Scripts/Ledger/Script%20spCreateLedgerReadout.sql 
 </p><p>
 _**ItemDetail Section -**_ 
 </p><p> 
-Typical for Credits and Debit editing (Two years older and a little less sophisticated)
+_Typical for Credits and Debit editing (Two years older and a little less sophisticated)_
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Controllers/CreditsController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Views/Credits/Edit.cshtml 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/ItemDetail/Views/Shared/_EditForm.cshtml 
