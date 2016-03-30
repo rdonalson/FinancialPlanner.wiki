@@ -39,22 +39,22 @@ _**FinancialPlanner.Web – **_
 Common JS:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/common/common.js 
 </p><p>
-_**Custom Flot jQuery Plugin:**_
+Custom Flot jQuery Plugin:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/flot/jquery.flot.fp-time.js 
 </p><p>
 _**Display Section -**_
-_**Timeline Chart:**_
+Timeline Chart:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/TimelineController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Scripts/codebehind/views/Timeline/Index.js 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/Index.cshtml
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Timeline/_TimelineChart.cshtml 
 </p><p>
-_**Ledger Readout:**_
+Ledger Readout:
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Controllers/LedgerController.cs 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/Index.cshtml 
 https://github.com/rdonalson/FinancialPlanner/blob/master/FinancialPlanner.Web/Areas/Display/Views/Ledger/_LedgerReadout.cshtml 
 </p><p>
-_**Ledger & Timeline Procedure:**_
+Ledger & Timeline Procedure:
 https://github.com/rdonalson/FinancialPlanner/blob/master/Database%20Scripts/Ledger/Script%20spCreateLedgerReadout.sql 
 </p><p>
 _**ItemDetail Section -**_  
